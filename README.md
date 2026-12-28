@@ -80,17 +80,24 @@ Category filters
 5. Repository Structure
 
 ecommerce-sales-analysis-powerbi/
+
 │
 ├── Dataset/
 │   └── E-Commerce_Sales_Data.xlsx
+
 │
 ├── PowerBI/
 │   └── Ecommerce_Sales_Dashboard.pbix
+
 │
 ├── Screenshots/
+
 │   ├── Sales_Overview.png
+
 │   ├── Product_Category_Analysis.png
+
 │   └── Customer_Sales_Analysis.png
+
 
 └── README.md
 
