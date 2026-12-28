@@ -2,20 +2,25 @@
 Interactive E-Commerce Sales Dashboard built using Microsoft Power BI to analyze revenue, profit, product performance, regional sales, and customer activity.
 
 2. Project Objectives
+
 Analyze overall sales revenue and profitability.
+
 Identify top-performing products and categories.
+
 Compare sales performance across different regions.
+
 Understand customer-related sales activity.
+
 Analyze the relationship between discounts and sales performance.
 
-3. Tools and Technologies
+4. Tools and Technologies
 Microsoft Power BI
 Power Query
 DAX (Data Analysis Expressions)
 Data Visualization
 Microsoft Excel (Dataset)
 
-4. Dashboard Pages
+5. Dashboard Pages
 
 Page 1: Sales Overview
 Total Revenue
