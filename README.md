@@ -3,51 +3,78 @@ Interactive E-Commerce Sales Dashboard built using Microsoft Power BI to analyze
 
 2. Project Objectives
 
-Analyze overall sales revenue and profitability.
+-Analyze overall sales revenue and profitability.
 
-Identify top-performing products and categories.
+-Identify top-performing products and categories.
 
-Compare sales performance across different regions.
+-Compare sales performance across different regions.
 
-Understand customer-related sales activity.
+-Understand customer-related sales activity.
 
-Analyze the relationship between discounts and sales performance.
+-Analyze the relationship between discounts and sales performance.
 
 4. Tools and Technologies
+
 Microsoft Power BI
+
 Power Query
+
 DAX (Data Analysis Expressions)
+
 Data Visualization
+
 Microsoft Excel (Dataset)
 
-5. Dashboard Pages
+6. Dashboard Pages
 
 Page 1: Sales Overview
+
 Total Revenue
+
 Total Profit
+
 Sales Quantity
+
 Sales trends
+
 Regional sales performance
+
 Category-wise sales analysis
+
 <img width="1347" height="762" alt="Sales Overview" src="https://github.com/user-attachments/assets/5ae4fd24-84fa-4899-950d-6e852fd8bc9d" />
 
 Page 2: Product and Category Analysis
+
 Product-wise revenue and profit
+
 Category performance comparison
+
 Quantity analysis
+
 Discount analysis
+
 <img width="1294" height="726" alt="Product and category analysis" src="https://github.com/user-attachments/assets/6e49c914-4bf6-40f9-ae6e-cd0abcb57696" />
 
 Page 3: Customer Sales Analysis
+
 Customer-related revenue analysis
+
 Customer-related order activity
+
 Regional distribution
+
 Category filters
+
 <img width="1285" height="727" alt="Customers sales analysis" src="https://github.com/user-attachments/assets/290a0bd9-b4c7-4993-90ff-950c1f665328" />
 
 5. Key Learning Outcomes
-Creating interactive dashboards using Power BI.
-Developing DAX measures for business KPIs.
-Analyzing sales and profitability.
-Comparing product and regional performance.
-Presenting business information through visualizations.
+   
+-Creating interactive dashboards using Power BI.
+
+-Developing DAX measures for business KPIs.
+
+-Analyzing sales and profitability.
+
+-Comparing product and regional performance.
+
+-Presenting business information through visualizations.
