@@ -1,7 +1,7 @@
 # E-commerce-sales-analysis-powerbi
 Interactive E-Commerce Sales Dashboard built using Microsoft Power BI to analyze revenue, profit, product performance, regional sales, and customer activity.
 
-2. Project Objectives
+1. Project Objectives
 
 -Analyze overall sales revenue and profitability.
 
@@ -13,19 +13,17 @@ Interactive E-Commerce Sales Dashboard built using Microsoft Power BI to analyze
 
 -Analyze the relationship between discounts and sales performance.
 
-4. Tools and Technologies
+2. Tools and Technologies
 
 Microsoft Power BI
 
 Power Query
 
-DAX (Data Analysis Expressions)
-
 Data Visualization
 
 Microsoft Excel (Dataset)
 
-6. Dashboard Pages
+3. Dashboard Pages
 
 Page 1: Sales Overview
 
@@ -67,7 +65,7 @@ Category filters
 
 <img width="1285" height="727" alt="Customers sales analysis" src="https://github.com/user-attachments/assets/290a0bd9-b4c7-4993-90ff-950c1f665328" />
 
-5. Key Learning Outcomes
+4. Key Learning Outcomes
    
 -Creating interactive dashboards using Power BI.
 
@@ -78,3 +76,21 @@ Category filters
 -Comparing product and regional performance.
 
 -Presenting business information through visualizations.
+
+5. Repository Structure
+
+ecommerce-sales-analysis-powerbi/
+│
+├── Dataset/
+│   └── E-Commerce_Sales_Data.xlsx
+│
+├── PowerBI/
+│   └── Ecommerce_Sales_Dashboard.pbix
+│
+├── Screenshots/
+│   ├── Sales_Overview.png
+│   ├── Product_Category_Analysis.png
+│   └── Customer_Sales_Analysis.png
+
+└── README.md
+
